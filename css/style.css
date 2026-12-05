@@ -1,0 +1,17 @@
+/* تنسيقات بسيطة إضافية فوق Bootstrap */
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+#errorBox {
+  min-height: 1.5rem; /* يحجز مكان الرسالة حتى لا تقفز الصفحة */
+}
+
+.student-item {
+  border-bottom: 1px solid #dee2e6;
+  padding: 6px 0;
+}
+
+.student-item:last-child {
+  border-bottom: none;
+}
